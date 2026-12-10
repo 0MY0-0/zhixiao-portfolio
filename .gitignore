@@ -1,0 +1,8 @@
+node_modules/
+dist/
+tmp_html/
+shots/
+scripts/
+*.mjs
+.DS_Store
+.env
