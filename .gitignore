@@ -2,7 +2,11 @@ node_modules/
 dist/
 tmp_html/
 shots/
-scripts/
 *.mjs
+*.tsbuildinfo
 .DS_Store
 .env
+logos.html
+logosWhite.html
+logosWhite2.html
+videoFrames.html
