@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
 import { StoreProvider } from './store'
+import { AuthUIProvider } from './AuthUI'
 import IdentityPage from './pages/IdentityPage'
 import HighSchoolPage from './pages/HighSchoolPage'
 import CollegePickPage from './pages/CollegePickPage'
@@ -46,11 +47,13 @@ function AnimatedRoutes() {
 
 export default function App() {
   return (
-    <StoreProvider>
-      <BrowserRouter>
-        <ScrollToTop />
-        <AnimatedRoutes />
-      </BrowserRouter>
-    </StoreProvider>
+    <AuthUIProvider>
+      <StoreProvider>
+        <BrowserRouter>
+          <ScrollToTop />
+          <AnimatedRoutes />
+        </BrowserRouter>
+      </StoreProvider>
+    </AuthUIProvider>
   )
 }

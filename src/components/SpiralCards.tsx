@@ -45,10 +45,10 @@ export default function SpiralCards({
     setFocus(f => n ? (f + dir + n) % n : 0)
   }, [n])
 
-  // 自动旋转：复刻视频里卡片自己流转的感觉；用户一操作就停
+  // 自动旋转：复刻视频里卡片自己缓缓流转的感觉；用户一操作就停
   useEffect(() => {
     if (!auto || hover || n < 2) return
-    const id = window.setInterval(() => setFocus(f => (f + 1) % n), 2600)
+    const id = window.setInterval(() => setFocus(f => (f + 1) % n), 3400)
     return () => window.clearInterval(id)
   }, [auto, hover, n])
 
@@ -102,7 +102,7 @@ export default function SpiralCards({
             key={c.u.id}
             onClick={() => c.front ? onPick(c.u) : (setAuto(false), setFocus(c.i))}
             aria-label={c.front ? `绑定${c.u.name}` : `查看${c.u.name}`}
-            className="absolute text-left overflow-hidden rounded-[2px]"
+            className={`absolute text-left overflow-hidden rounded-[2px] ${c.front ? 'is-front' : ''}`}
             style={{
               left: '50%', top: '50%',
               width: compact ? 204 : 246, height: compact ? 108 : 130,
@@ -118,11 +118,12 @@ export default function SpiralCards({
             }}
             animate={{ x: c.x * geo, y: c.y * geo, rotate: c.rotate, scale: c.scale, opacity: c.opacity }}
             initial={{ x: c.x * geo - 48, y: c.y * geo + 28, rotate: c.rotate - 6, scale: c.scale * .8, opacity: 0 }}
-            transition={{ type: 'spring', stiffness: 190, damping: 26, mass: .8 }}
+            transition={{ type: 'spring', stiffness: 120, damping: 22, mass: 1.05 }}
             whileHover={{ scale: c.scale * (c.front ? 1.035 : 1.06), opacity: Math.min(1, c.opacity + .22) }}
           >
+            {c.front && <span className="card-sheen" />}
             {c.active ? (
-              <div className="relative z-10 flex h-full flex-col justify-between" style={{ padding: compact ? 11 : 16 }}>
+              <div className={`relative z-10 flex h-full flex-col justify-between ${c.front ? 'card-float' : ''}`} style={{ padding: compact ? 11 : 16 }}>
                 <div className="flex items-start justify-between">
                   <div className="flex items-center gap-2">
                     <span className="flex items-center justify-center rounded-[2px]" style={{ width: compact ? 27 : 34, height: compact ? 27 : 34, background: 'rgba(255,255,255,.09)' }}>

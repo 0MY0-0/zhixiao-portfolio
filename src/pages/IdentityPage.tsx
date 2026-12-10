@@ -12,22 +12,29 @@ export default function IdentityPage() {
 
   const play = () => {
     const ctx = gsap.context(() => {
+      gsap.set('.title-sheen', { xPercent: -120 })
       const tl = gsap.timeline({ defaults: { ease: 'power3.out' } })
-      // 阶段 1 — 顶部小元素淡入（视频开场：细线 + 小标记）
-      tl.fromTo('.sel-kicker', { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: .5 })
-        .fromTo('.sel-rule', { scaleX: 0 }, { scaleX: 1, duration: .5, transformOrigin: 'left center' }, '-=.25')
-        .fromTo('.sel-topnote', { opacity: 0 }, { opacity: 1, duration: .5 }, '-=.35')
-      // 阶段 2 — 超粗标题镜像翻转显现（视频核心：逐行翻转 + 倒影）
+      // 阶段 0 — 镜头缓慢推近（视频开场的呼吸感）
+      tl.fromTo('.sel-camera',
+        { scale: 1.035, transformOrigin: '50% 40%' },
+        { scale: 1, duration: 2.2, ease: 'power2.out' }, 0)
+      // 阶段 1 — 顶部小元素淡入（细线 + 小标记）
+        .fromTo('.sel-kicker', { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: .7 }, .1)
+        .fromTo('.sel-rule', { scaleX: 0 }, { scaleX: 1, duration: .8, transformOrigin: 'left center' }, '-=.4')
+        .fromTo('.sel-topnote', { opacity: 0 }, { opacity: 1, duration: .7 }, '-=.5')
+      // 阶段 2 — 超粗标题镜像翻转（逐行、更慢更稳，带回弹余韵）
         .fromTo('.sel-word',
-          { rotateX: -92, opacity: 0, transformOrigin: '50% 100%' },
-          { rotateX: 0, opacity: 1, duration: .85, stagger: .14, ease: 'back.out(1.15)' }, '-=.1')
+          { rotateX: -96, opacity: 0, transformOrigin: '50% 100%' },
+          { rotateX: 0, opacity: 1, duration: 1.15, stagger: .18, ease: 'expo.out' }, '-=.2')
+      // 光泽从左扫过标题（镜面反光）
+        .to('.title-sheen', { xPercent: 120, duration: 1.15, ease: 'power1.inOut' }, '-=.85')
       // 阶段 3 — 副标题淡入
-        .fromTo('.sel-sub', { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: .5 }, '-=.25')
-      // 阶段 4 — 深色卡片沿阶梯路径错落浮现（视频结尾：阶梯卡片组）
+        .fromTo('.sel-sub', { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: .7 }, '-=.55')
+      // 阶段 4 — 卡片沿阶梯路径立体浮现（带 rotationX 的层次感）
         .fromTo('.sel-card',
-          { opacity: 0, y: 70, x: (i: number) => i === 0 ? -34 : 34, rotate: (i: number) => i === 0 ? -3.5 : 3.5 },
-          { opacity: 1, y: 0, x: 0, rotate: 0, duration: .9, stagger: .18, ease: 'power4.out' }, '-=.15')
-        .fromTo('.sel-foot', { opacity: 0 }, { opacity: 1, duration: .5 }, '-=.4')
+          { opacity: 0, y: 78, rotateX: 14, x: (i: number) => i === 0 ? -38 : 38, rotate: (i: number) => i === 0 ? -4 : 4, transformOrigin: '50% 100%' },
+          { opacity: 1, y: 0, rotateX: 0, x: 0, rotate: 0, duration: 1.15, stagger: .22, ease: 'expo.out' }, '-=.35')
+        .fromTo('.sel-foot', { opacity: 0 }, { opacity: 1, duration: .6 }, '-=.5')
     }, root)
     return () => ctx.revert()
   }
@@ -51,7 +58,7 @@ export default function IdentityPage() {
         <span className="sel-topnote text-[13px]" style={{ color: '#77776F' }}>一个面向高中生与大学生的大学信息社区</span>
       </div>
 
-      <div className="container-x" style={{ paddingTop: 'clamp(48px,8vh,96px)', paddingBottom: 60 }}>
+      <div className="sel-camera container-x" style={{ paddingTop: 'clamp(48px,8vh,96px)', paddingBottom: 60 }}>
         {/* 开场标记 */}
         <div className="sel-kicker flex items-center gap-4">
           <span className="text-[12px] font-bold tracking-[.16em] uppercase" style={{ color: '#FF4A2B' }}>01 — 选择你的身份</span>
@@ -61,13 +68,19 @@ export default function IdentityPage() {
         {/* 超粗标题 + 镜像倒影 */}
         <div style={{ paddingBottom: 90 }}>
           <div className="flex flex-col" style={{ transformStyle: 'preserve-3d' }}>
-            <div className="mirror-wrap sel-word display leading-[.86]" style={{ fontSize: 'clamp(64px,13vw,168px)' }}>
-              CHOOSE
-              <div className="mirror-reflection display leading-[.86]" style={{ fontSize: 'inherit' }}>CHOOSE</div>
+            <div className="relative w-fit">
+              <div className="mirror-wrap sel-word display leading-[.86]" style={{ fontSize: 'clamp(64px,13vw,168px)' }}>
+                CHOOSE
+                <div className="mirror-reflection display leading-[.86]" style={{ fontSize: 'inherit' }}>CHOOSE</div>
+              </div>
+              <span className="title-sheen" />
             </div>
-            <div className="mirror-wrap sel-word display leading-[.86]" style={{ fontSize: 'clamp(64px,13vw,168px)', color: '#FF4A2B' }}>
-              YOUR SIDE
-              <div className="mirror-reflection display leading-[.86]" style={{ fontSize: 'inherit', color: '#FF4A2B' }}>YOUR SIDE</div>
+            <div className="relative w-fit">
+              <div className="mirror-wrap sel-word display leading-[.86]" style={{ fontSize: 'clamp(64px,13vw,168px)', color: '#FF4A2B' }}>
+                YOUR SIDE
+                <div className="mirror-reflection display leading-[.86]" style={{ fontSize: 'inherit', color: '#FF4A2B' }}>YOUR SIDE</div>
+              </div>
+              <span className="title-sheen" />
             </div>
           </div>
         </div>
@@ -77,7 +90,7 @@ export default function IdentityPage() {
         </p>
 
         {/* 两张身份卡 — 阶梯错落 */}
-        <div className="mt-12 grid gap-5 md:grid-cols-2 md:gap-8">
+        <div className="mt-12 grid gap-5 md:grid-cols-2 md:gap-8" style={{ perspective: '1200px' }}>
           {/* 高中生 */}
           <button onClick={() => choose('high')} className="sel-card card-dark edge-glow group relative text-left p-8 md:p-10 rounded-[3px] min-h-[260px] flex flex-col justify-between"
             style={{ transform: 'translateY(0)' }}>

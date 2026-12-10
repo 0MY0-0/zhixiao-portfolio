@@ -243,6 +243,119 @@ export const universities: University[] = [
     majors: [{ name: '航空航天工程', rank: 'A+' }, { name: '计算机科学与技术', rank: 'A+' }, { name: '仪器科学', rank: 'A+' }, { name: '控制科学', rank: 'A' }],
     scores: [{ year: '2025', min: 642, rank: 1390 }, { year: '2024', min: 639, rank: 1480 }, { year: '2023', min: 636, rank: 1570 }],
   },
+  // —— 扩充院校（无官方校徽图，UI 自动回退为文字校徽）——
+  {
+    id: 'hit', name: '哈尔滨工业大学', en: 'Harbin Institute of Technology', city: '哈尔滨', tags: ['985', '211', '双一流'], tier: '理工类',
+    minScore: 640, emoji: '哈', color: '#1B3A6B', accent: '#2E5A96', students: 705, answerRate: '95%',
+    desc: '哈尔滨工业大学是工信部直属的工科强校，航天、机械、计算机与控制学科实力顶尖，被誉为工程师的摇篮。',
+    majors: [{ name: '航空航天工程', rank: 'A+' }, { name: '机械工程', rank: 'A+' }, { name: '计算机科学与技术', rank: 'A+' }, { name: '控制科学', rank: 'A+' }],
+    scores: [{ year: '2025', min: 640, rank: 1450 }, { year: '2024', min: 637, rank: 1540 }, { year: '2023', min: 634, rank: 1630 }],
+  },
+  {
+    id: 'bupt', name: '北京邮电大学', en: 'Beijing University of Posts and Telecommunications', city: '北京', tags: ['211', '双一流'], tier: '理工类',
+    minScore: 638, emoji: '邮', color: '#0B4F8A', accent: '#2574B8', students: 680, answerRate: '96%',
+    desc: '北京邮电大学以信息通信为特色，计算机、通信工程与网络空间安全就业口碑极佳，互联网与大厂就业资源丰富。',
+    majors: [{ name: '通信工程', rank: 'A+' }, { name: '计算机科学与技术', rank: 'A+' }, { name: '网络空间安全', rank: 'A' }, { name: '电子信息工程', rank: 'A' }],
+    scores: [{ year: '2025', min: 638, rank: 1500 }, { year: '2024', min: 635, rank: 1590 }, { year: '2023', min: 632, rank: 1680 }],
+  },
+  {
+    id: 'cuhk', name: '香港中文大学', en: 'The Chinese University of Hong Kong', city: '香港', tags: ['双一流'], tier: '综合类',
+    minScore: 655, emoji: '港', color: '#8C1D40', accent: '#B23A5E', students: 520, answerRate: '93%',
+    desc: '香港中文大学实行书院制，中西文化交融，信息工程、商科与医学优势突出，国际化程度高。',
+    majors: [{ name: '信息工程', rank: 'A+' }, { name: '金融', rank: 'A' }, { name: '医学', rank: 'A' }, { name: '社会学', rank: 'A' }],
+    scores: [{ year: '2025', min: 655, rank: 950 }, { year: '2024', min: 652, rank: 1020 }, { year: '2023', min: 649, rank: 1100 }],
+  },
+  {
+    id: 'scu', name: '四川大学', en: 'Sichuan University', city: '成都', tags: ['985', '211', '双一流'], tier: '综合类',
+    minScore: 628, emoji: '川', color: '#0B6B4F', accent: '#1E9770', students: 860, answerRate: '92%',
+    desc: '四川大学是西南地区综合性名校，口腔医学、医学与文学学科全国领先，校园规模大、学科门类齐全。',
+    majors: [{ name: '口腔医学', rank: 'A+' }, { name: '临床医学', rank: 'A' }, { name: '中国语言文学', rank: 'A+' }, { name: '材料科学', rank: 'A' }],
+    scores: [{ year: '2025', min: 628, rank: 1900 }, { year: '2024', min: 625, rank: 2000 }, { year: '2023', min: 622, rank: 2100 }],
+  },
+  {
+    id: 'hust', name: '华中科技大学', en: 'Huazhong University of Science and Technology', city: '武汉', tags: ['985', '211', '双一流'], tier: '理工类',
+    minScore: 636, emoji: '华', color: '#1B5C9E', accent: '#357FC4', students: 795, answerRate: '95%',
+    desc: '华中科技大学工科与医学并重，机械、光电、临床医学实力强劲，创新创业氛围活跃。',
+    majors: [{ name: '机械工程', rank: 'A+' }, { name: '光学工程', rank: 'A+' }, { name: '临床医学', rank: 'A+' }, { name: '计算机科学与技术', rank: 'A' }],
+    scores: [{ year: '2025', min: 636, rank: 1560 }, { year: '2024', min: 633, rank: 1650 }, { year: '2023', min: 630, rank: 1740 }],
+  },
+  {
+    id: 'xmu', name: '厦门大学', en: 'Xiamen University', city: '厦门', tags: ['985', '211', '双一流'], tier: '综合类',
+    minScore: 634, emoji: '厦', color: '#0B6E8C', accent: '#1E97B8', students: 612, answerRate: '94%',
+    desc: '厦门大学被誉为最美校园之一，经济学、会计学与海洋科学见长，地处海滨城市，氛围开放。',
+    majors: [{ name: '会计学', rank: 'A+' }, { name: '经济学', rank: 'A+' }, { name: '海洋科学', rank: 'A+' }, { name: '化学', rank: 'A' }],
+    scores: [{ year: '2025', min: 634, rank: 1680 }, { year: '2024', min: 631, rank: 1770 }, { year: '2023', min: 628, rank: 1860 }],
+  },
+  {
+    id: 'bit', name: '北京理工大学', en: 'Beijing Institute of Technology', city: '北京', tags: ['985', '211', '双一流'], tier: '理工类',
+    minScore: 637, emoji: '理', color: '#8C1D1D', accent: '#B23A3A', students: 598, answerRate: '94%',
+    desc: '北京理工大学是国防七子之一，兵器、车辆工程与信息技术学科实力突出，科研实力雄厚。',
+    majors: [{ name: '兵器科学与技术', rank: 'A+' }, { name: '车辆工程', rank: 'A+' }, { name: '信息与通信工程', rank: 'A' }, { name: '计算机科学与技术', rank: 'A' }],
+    scores: [{ year: '2025', min: 637, rank: 1530 }, { year: '2024', min: 634, rank: 1620 }, { year: '2023', min: 631, rank: 1710 }],
+  },
+  {
+    id: 'nuaa', name: '南京航空航天大学', en: 'Nanjing University of Aeronautics and Astronautics', city: '南京', tags: ['211', '双一流'], tier: '理工类',
+    minScore: 624, emoji: '航', color: '#1B4C8C', accent: '#3776B6', students: 556, answerRate: '94%',
+    desc: '南京航空航天大学以航空航天为特色，飞行器设计、自动化与力学学科实力强，行业认可度高。',
+    majors: [{ name: '飞行器设计', rank: 'A+' }, { name: '控制科学', rank: 'A' }, { name: '力学', rank: 'A+' }, { name: '机械工程', rank: 'A' }],
+    scores: [{ year: '2025', min: 624, rank: 2050 }, { year: '2024', min: 621, rank: 2140 }, { year: '2023', min: 618, rank: 2230 }],
+  },
+  {
+    id: 'ecupl', name: '华东政法大学', en: 'East China University of Political Science and Law', city: '上海', tags: ['双一流'], tier: '政法类',
+    minScore: 620, emoji: '法', color: '#6B1F2E', accent: '#96384A', students: 424, answerRate: '92%',
+    desc: '华东政法大学是华东地区法学重镇，法学学科实力顶尖，位于上海，法律实务与就业资源优越。',
+    majors: [{ name: '法学', rank: 'A+' }, { name: '知识产权', rank: 'A+' }, { name: '刑法学', rank: 'A' }, { name: '国际法', rank: 'A' }],
+    scores: [{ year: '2025', min: 620, rank: 2180 }, { year: '2024', min: 617, rank: 2270 }, { year: '2023', min: 614, rank: 2360 }],
+  },
+  {
+    id: 'cmu', name: '中国医科大学', en: 'China Medical University', city: '沈阳', tags: ['双一流'], tier: '医药类',
+    minScore: 610, emoji: '医', color: '#0B6B5C', accent: '#1E9B82', students: 380, answerRate: '91%',
+    desc: '中国医科大学历史底蕴深厚，临床医学与口腔医学实力突出，是东北地区重要的医学人才培养基地。',
+    majors: [{ name: '临床医学', rank: 'A' }, { name: '口腔医学', rank: 'A' }, { name: '麻醉学', rank: 'A-' }, { name: '护理学', rank: 'B+' }],
+    scores: [{ year: '2025', min: 610, rank: 2450 }, { year: '2024', min: 607, rank: 2540 }, { year: '2023', min: 604, rank: 2630 }],
+  },
+  {
+    id: 'sdu', name: '山东大学', en: 'Shandong University', city: '济南', tags: ['985', '211', '双一流'], tier: '综合类',
+    minScore: 626, emoji: '鲁', color: '#8C1D3A', accent: '#B23A5E', students: 744, answerRate: '93%',
+    desc: '山东大学学科门类齐全，数学、文学与医学见长，在齐鲁文化腹地，学术传统深厚。',
+    majors: [{ name: '数学与应用数学', rank: 'A+' }, { name: '中国语言文学', rank: 'A+' }, { name: '临床医学', rank: 'A' }, { name: '材料科学', rank: 'A' }],
+    scores: [{ year: '2025', min: 626, rank: 1940 }, { year: '2024', min: 623, rank: 2030 }, { year: '2023', min: 620, rank: 2120 }],
+  },
+  {
+    id: 'jlu', name: '吉林大学', en: 'Jilin University', city: '长春', tags: ['985', '211', '双一流'], tier: '综合类',
+    minScore: 622, emoji: '吉', color: '#0B5C8C', accent: '#2E85BC', students: 720, answerRate: '92%',
+    desc: '吉林大学规模宏大、学科全面，车辆工程、地质与法学实力突出，东北综合名校。',
+    majors: [{ name: '车辆工程', rank: 'A+' }, { name: '地质学', rank: 'A+' }, { name: '法学', rank: 'A' }, { name: '计算机科学与技术', rank: 'A' }],
+    scores: [{ year: '2025', min: 622, rank: 2100 }, { year: '2024', min: 619, rank: 2190 }, { year: '2023', min: 616, rank: 2280 }],
+  },
+  {
+    id: 'cdut', name: '电子科技大学', en: 'University of Electronic Science and Technology of China', city: '成都', tags: ['985', '211', '双一流'], tier: '理工类',
+    minScore: 633, emoji: '电', color: '#1B4C8C', accent: '#3776B6', students: 640, answerRate: '96%',
+    desc: '电子科技大学是电子信息领域顶尖高校，电子科学、通信与计算机学科实力强，互联网就业口碑佳。',
+    majors: [{ name: '电子科学与技术', rank: 'A+' }, { name: '信息与通信工程', rank: 'A+' }, { name: '计算机科学与技术', rank: 'A' }, { name: '集成电路', rank: 'A' }],
+    scores: [{ year: '2025', min: 633, rank: 1720 }, { year: '2024', min: 630, rank: 1810 }, { year: '2023', min: 627, rank: 1900 }],
+  },
+  {
+    id: 'nwpu', name: '西北工业大学', en: 'Northwestern Polytechnical University', city: '西安', tags: ['985', '211', '双一流'], tier: '理工类',
+    minScore: 628, emoji: '西', color: '#1B3A6B', accent: '#2E5A96', students: 588, answerRate: '94%',
+    desc: '西北工业大学专注航空航天与航海领域，三航特色鲜明，科研实力强，国防科技人才摇篮。',
+    majors: [{ name: '航空航天工程', rank: 'A+' }, { name: '航海工程', rank: 'A+' }, { name: '材料科学', rank: 'A' }, { name: '计算机科学与技术', rank: 'A' }],
+    scores: [{ year: '2025', min: 628, rank: 1910 }, { year: '2024', min: 625, rank: 2000 }, { year: '2023', min: 622, rank: 2090 }],
+  },
+  {
+    id: 'szu', name: '深圳大学', en: 'Shenzhen University', city: '深圳', tags: ['双一流'], tier: '综合类',
+    minScore: 615, emoji: '深', color: '#0B6B8C', accent: '#1E97B8', students: 528, answerRate: '93%',
+    desc: '深圳大学坐拥特区资源，计算机、建筑与商科发展迅速，创新创业氛围浓厚，就业地域优势明显。',
+    majors: [{ name: '计算机科学与技术', rank: 'A' }, { name: '建筑学', rank: 'A' }, { name: '电子信息工程', rank: 'A-' }, { name: '工商管理', rank: 'B+' }],
+    scores: [{ year: '2025', min: 615, rank: 2320 }, { year: '2024', min: 612, rank: 2410 }, { year: '2023', min: 609, rank: 2500 }],
+  },
+  {
+    id: 'ynu', name: '云南大学', en: 'Yunnan University', city: '昆明', tags: ['211', '双一流'], tier: '综合类',
+    minScore: 600, emoji: '云', color: '#0B6B4F', accent: '#1E9770', students: 412, answerRate: '90%',
+    desc: '云南大学是西南地区综合性名校，民族学、生态学与历史学特色鲜明，校园环境优美。',
+    majors: [{ name: '民族学', rank: 'A+' }, { name: '生态学', rank: 'A+' }, { name: '历史学', rank: 'A-' }, { name: '生物学', rank: 'B+' }],
+    scores: [{ year: '2025', min: 600, rank: 2680 }, { year: '2024', min: 597, rank: 2770 }, { year: '2023', min: 594, rank: 2860 }],
+  },
 ]
 
 export type Mentor = {
@@ -293,7 +406,7 @@ export const posts: Post[] = [
 export const topics = ['全部', '志愿填报', '专业选择', '高考经验', '校园生活', '保研', '基础学科', '考研']
 
 // 按地区的近两年投档线（浙江示例数据，演示"先选地区→看两年分数线"）
-export const regions = ['浙江省', '江苏省', '山东省', '广东省', '河南省', '四川省', '湖北省', '河北省']
+export const regions = ['浙江省', '江苏省', '山东省', '广东省', '河南省', '四川省', '湖北省', '河北省', '湖南省', '安徽省', '福建省', '陕西省', '重庆市', '上海市']
 
 export type RegionScore = { school: string; y2025: number; rank2025: number; y2024: number; rank2024: number }
 export const regionScores: Record<string, RegionScore[]> = {
@@ -314,6 +427,70 @@ export const regionScores: Record<string, RegionScore[]> = {
     { school: '浙江大学', y2025: 654, rank2025: 980, y2024: 650, rank2024: 1050 },
     { school: '南京大学', y2025: 649, rank2025: 1120, y2024: 646, rank2024: 1190 },
     { school: '上海交通大学', y2025: 661, rank2025: 760, y2024: 658, rank2024: 820 },
+  ],
+  '广东省': [
+    { school: '清华大学', y2025: 690, rank2025: 90, y2024: 687, rank2024: 105 },
+    { school: '复旦大学', y2025: 673, rank2025: 400, y2024: 670, rank2024: 435 },
+    { school: '中山大学', y2025: 645, rank2025: 1250, y2024: 642, rank2024: 1330 },
+    { school: '华南理工大学', y2025: 632, rank2025: 1780, y2024: 629, rank2024: 1870 },
+  ],
+  '河南省': [
+    { school: '清华大学', y2025: 688, rank2025: 105, y2024: 685, rank2024: 120 },
+    { school: '北京大学', y2025: 686, rank2025: 130, y2024: 683, rank2024: 148 },
+    { school: '浙江大学', y2025: 660, rank2025: 720, y2024: 656, rank2024: 790 },
+    { school: '武汉大学', y2025: 638, rank2025: 1620, y2024: 635, rank2024: 1710 },
+  ],
+  '四川省': [
+    { school: '清华大学', y2025: 689, rank2025: 95, y2024: 686, rank2024: 110 },
+    { school: '电子科技大学', y2025: 655, rank2025: 880, y2024: 651, rank2024: 950 },
+    { school: '四川大学', y2025: 630, rank2025: 1860, y2024: 627, rank2024: 1950 },
+    { school: '重庆大学', y2025: 620, rank2025: 2180, y2024: 617, rank2024: 2270 },
+  ],
+  '湖北省': [
+    { school: '武汉大学', y2025: 645, rank2025: 1240, y2024: 642, rank2024: 1320 },
+    { school: '华中科技大学', y2025: 640, rank2025: 1410, y2024: 637, rank2024: 1500 },
+    { school: '中国地质大学', y2025: 608, rank2025: 2720, y2024: 605, rank2024: 2810 },
+    { school: '武汉理工大学', y2025: 605, rank2025: 2790, y2024: 602, rank2024: 2880 },
+  ],
+  '河北省': [
+    { school: '北京大学', y2025: 683, rank2025: 165, y2024: 680, rank2024: 180 },
+    { school: '浙江大学', y2025: 652, rank2025: 1020, y2024: 649, rank2024: 1090 },
+    { school: '南开大学', y2025: 642, rank2025: 1380, y2024: 639, rank2024: 1470 },
+    { school: '天津大学', y2025: 636, rank2025: 1580, y2024: 633, rank2024: 1670 },
+  ],
+  '湖南省': [
+    { school: '清华大学', y2025: 687, rank2025: 110, y2024: 684, rank2024: 125 },
+    { school: '中南大学', y2025: 632, rank2025: 1760, y2024: 629, rank2024: 1850 },
+    { school: '湖南大学', y2025: 618, rank2025: 2240, y2024: 615, rank2024: 2330 },
+    { school: '国防科技大学', y2025: 641, rank2025: 1420, y2024: 638, rank2024: 1510 },
+  ],
+  '安徽省': [
+    { school: '中国科学技术大学', y2025: 650, rank2025: 1080, y2024: 647, rank2024: 1150 },
+    { school: '浙江大学', y2025: 655, rank2025: 910, y2024: 651, rank2024: 980 },
+    { school: '南京大学', y2025: 648, rank2025: 1150, y2024: 645, rank2024: 1220 },
+    { school: '合肥工业大学', y2025: 608, rank2025: 2730, y2024: 605, rank2024: 2820 },
+  ],
+  '福建省': [
+    { school: '厦门大学', y2025: 636, rank2025: 1570, y2024: 633, rank2024: 1660 },
+    { school: '福州大学', y2025: 600, rank2025: 2690, y2024: 597, rank2024: 2780 },
+    { school: '华侨大学', y2025: 580, rank2025: 3100, y2024: 577, rank2024: 3190 },
+  ],
+  '陕西省': [
+    { school: '西安交通大学', y2025: 641, rank2025: 1400, y2024: 638, rank2024: 1490 },
+    { school: '西北工业大学', y2025: 630, rank2025: 1840, y2024: 627, rank2024: 1930 },
+    { school: '西安电子科技大学', y2025: 622, rank2025: 2120, y2024: 619, rank2024: 2210 },
+    { school: '长安大学', y2025: 590, rank2025: 2950, y2024: 587, rank2024: 3040 },
+  ],
+  '重庆市': [
+    { school: '重庆大学', y2025: 622, rank2025: 2110, y2024: 619, rank2024: 2200 },
+    { school: '西南大学', y2025: 600, rank2025: 2670, y2024: 597, rank2024: 2760 },
+    { school: '重庆邮电大学', y2025: 585, rank2025: 3020, y2024: 582, rank2024: 3110 },
+  ],
+  '上海市': [
+    { school: '复旦大学', y2025: 675, rank2025: 380, y2024: 672, rank2024: 415 },
+    { school: '上海交通大学', y2025: 673, rank2025: 410, y2024: 670, rank2024: 445 },
+    { school: '同济大学', y2025: 645, rank2025: 1230, y2024: 642, rank2024: 1310 },
+    { school: '华东师范大学', y2025: 632, rank2025: 1770, y2024: 629, rank2024: 1860 },
   ],
 }
 // 未列出的地区用统一基准数据，保证交互始终有内容
