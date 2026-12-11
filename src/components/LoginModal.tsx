@@ -81,7 +81,7 @@ export default function LoginModal({ onClose, onSuccess }: { onClose: () => void
             <Smartphone size={22} color="#fff" />
           </div>
           <h2 className="font-bold text-[26px] tracking-tight" style={{ color: 'var(--ink)' }}>登录知校</h2>
-          <p className="mt-1.5 text-[13px]" style={{ color: 'var(--ink-2)' }}>登录后你的帖子、学校标记与收藏会跨设备同步保存。</p>
+          <p className="mt-1.5 text-[13px]" style={{ color: 'var(--ink-2)' }}>登录后你的帖子、点赞与学校标记会跨设备同步保存。</p>
         </div>
 
         {/* 表单 */}
