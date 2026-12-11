@@ -25,7 +25,7 @@
 
 ### 技术栈与目录
 
-- Vite + React + TypeScript + Tailwind CSS；GSAP（载入动画）、Framer Motion（螺旋弹簧动画）、React Router、Three.js。
+- Vite + React + TypeScript + Tailwind CSS；GSAP（载入动画）、Framer Motion（螺旋弹簧动画）、React Router。
 - `src/pages/`：四个路由页面（身份 / 高中 / 选校 / 论坛）。
 - `src/components/SpiralCards.tsx`：视频式横向螺旋卡片核心组件。
 - `src/store.tsx`：全局状态与本地持久化。
