@@ -10,7 +10,7 @@
 |---|---|
 | **WorkBuddy**（主 AI Agent） | 全流程：写需求文档与可行性分析、搭建并开发整站、逐帧拆解参考视频、抓取与接入校徽、同步 Ardot 设计稿、安装并调用 gsap / react-bits / taste 三类 skill；续关特工的文档整合与工程梳理也在其中完成。 |
 | **dsh（DeepSeek Harness）** | 续关特工 2.5D 垂直切片工程（路径 `E:\dsh\continue_agent`）的协助开发。 |
-| **codot** | 续关特工「星尘防线」主工程的协助开发（路径 `Desktop\codot\continue-agent`，Godot 4.7.2）。 |
+| **codot** | 续关特工「星尘防线」主工程的协助开发（路径 `本地工程目录 continue-agent/`，Godot 4.7.2）。 |
 
 > 如你实际还用过其他工具（如 DeepSeek 网页版查资料、其他 Agent 做图/配音），请在此表补一行——评审会对照作品看这份清单。
 
